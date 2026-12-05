@@ -5,11 +5,11 @@ Two small agent skills that turn newsletter and alert emails into a tracked list
 | Skill | What it does |
 |---|---|
 | [set-up-watchlist](skills/set-up-watchlist/SKILL.md) | Defines a new watchlist with the user: senders, details, labels, files, schedule. |
-| [watchlist](skills/watchlist/SKILL.md) | Runs a watchlist: reads new emails, pulls out and fills in listings, logs the check, asks what to act on. |
+| [check-watchlists](skills/check-watchlists/SKILL.md) | Checks a watchlist: reads new emails, pulls out and fills in listings, logs the check, asks what to act on. |
 
 ## How it works
 
-- A **watchlist** is one category of listings, defined in one table: [templates/watchlists.md](templates/watchlists.md).
+- A **watchlist** is one category of listings, defined in one table: [templates/watchlists.md](templates/watchlists.md). Each has its own listings table, `{watchlist}-listings.md`, and check log, `{watchlist}-checks.md`.
 - A **listing** is something to act on, not news.
 - Each check is logged, so the next one picks up where it left off.
 - Every listing has a **status**: omitted by agent, omitted by user, tracking, upcoming, done or missed. Marking a listing **upcoming** turns it into a task with steps.
